@@ -79,5 +79,4 @@ The real file is in `ec2_2/`. It defines a Node Exporter job pointing to Server 
 
 
 
-## Credits
-The Java application comes from my trainer's repository: <link to the trainer's repository>.
+
