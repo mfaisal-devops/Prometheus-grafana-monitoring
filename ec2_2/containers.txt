@@ -1,0 +1,4 @@
+NAMES               IMAGE                    PORTS
+grafana             grafana/grafana          0.0.0.0:3000->3000/tcp, [::]:3000->3000/tcp
+prometheus          prom/prometheus          0.0.0.0:9090->9090/tcp, [::]:9090->9090/tcp
+blackbox-exporter   prom/blackbox-exporter   0.0.0.0:9115->9115/tcp, [::]:9115->9115/tcp
