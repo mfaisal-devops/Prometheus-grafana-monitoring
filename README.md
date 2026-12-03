@@ -64,7 +64,7 @@ The real file is in `ec2_2/`. It defines a Node Exporter job pointing to Server 
 1. Open `http://<SERVER-2-PUBLIC-IP>:3000` and log in (default `admin` / `admin`, then change the password).
 2. **Connections → Data sources → Add data source → Prometheus**, enter the Prometheus URL, then **Save and test**.
 3. **Dashboards → New → Import**, enter the dashboard ID (Node Exporter Full, ID 1860), choose the Prometheus data source, and import.
-4. Import the Blackbox Exporter dashboard the same way (ID `<ID you used>`, or upload the JSON from `grafana/dashboards/`).
+4. Import the Blackbox Exporter dashboard the same way.
 5. The Blackbox dashboard shows all probed websites.
 
 ## Repository structure
